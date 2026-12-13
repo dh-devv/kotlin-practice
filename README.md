@@ -7,7 +7,7 @@ Kotlin 문법의 기초부터 Android 앱 개발까지 학습한 내용을 단�
 ```text
 .
 ├── kotlin/
-│   ├── 01-basics/                       # 변수, 타입, 연산자, 입출력
+│   ├── 01-basics/                       # hello, 변수, 타입, 연산자, 입출력
 │   ├── 02-control-flow-and-functions/   # 조건문, 반복문, 함수
 │   ├── 03-object-oriented/              # 클래스, 인터페이스, 상속
 │   └── 04-collections-and-null-safety/  # 컬렉션, 널 안정성, 예외 처리
@@ -17,7 +17,6 @@ Kotlin 문법의 기초부터 Android 앱 개발까지 학습한 내용을 단�
 │   └── 03-data-and-architecture/        # 데이터 저장, 네트워크, 아키텍처
 ├── projects/
 │   └── android/                         # 완성된 Android 앱 프로젝트
-|
 └── README.md
 ```
 

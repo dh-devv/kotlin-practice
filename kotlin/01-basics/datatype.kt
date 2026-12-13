@@ -7,7 +7,7 @@ fun main() {
     val name = "홍길동"  // 문자열 : String
     var age : Int = 17   // 정수 : Int
     var height = 170.0
-    var weight : Float = 60.1  
+    var weight : Float = 60.1f
 
     var bmi = weight / ((height / 100) * (height / 100))
 
