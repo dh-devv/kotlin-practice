@@ -8,15 +8,18 @@ Kotlin 문법의 기초부터 Android 앱 개발까지 학습한 내용을 단�
 .
 ├── kotlin/
 │   ├── basics/        # 기본 문법, 변수, 타입
-│   ├── control-flow/  # 조건문, 반복문, 함수
-│   ├── oop/           # 클래스, 인터페이스, 상속
-│   └── collections/   # 컬렉션, 널 안정성, 예외 처리
+│   ├── functions/     # 함수 선언, 매개변수, 반환값
+│   ├── control-flow/  # 조건문과 반복문
+│   ├── collections/   # 리스트, 맵 등 컬렉션
+│   ├── null-safety/   # 널 안정성
+│   └── oop/           # 클래스, 인터페이스, 상속
 ├── android/
 │   ├── basics/  # Android 구성 요소와 생명주기
 │   ├── ui/      # 화면, 탐색, 사용자 입력
 │   └── data/    # 데이터 저장, 네트워크, 앱 구조
 ├── projects/
 │   └── android/  # 완성된 Android 앱 프로젝트
+├── build/        # 로컬 컴파일 산출물(.jar, Git 제외)
 └── README.md
 ```
 
@@ -25,8 +28,8 @@ Kotlin 문법의 기초부터 Android 앱 개발까지 학습한 내용을 단�
 ## 학습 순서
 
 1. `kotlin/basics`에서 기본 문법과 타입을 익힙니다.
-2. `kotlin/control-flow`와 `kotlin/oop`에서 제어 흐름, 함수, 객체지향 프로그래밍을 학습합니다.
-3. `kotlin/collections`에서 컬렉션과 널 안정성을 익히고 작은 Kotlin 프로그램을 만들어 봅니다.
+2. `kotlin/functions`와 `kotlin/control-flow`에서 함수, 조건문, 반복문을 학습합니다.
+3. `kotlin/collections`, `kotlin/null-safety`, `kotlin/oop`에서 주요 언어 기능을 익힙니다.
 4. `android/basics`와 `android/ui`를 학습한 뒤, `android/data`에서 데이터 처리와 앱 구조를 다룹니다.
 5. 배운 내용을 `projects/android/`의 독립적인 앱 프로젝트로 정리합니다.
 
