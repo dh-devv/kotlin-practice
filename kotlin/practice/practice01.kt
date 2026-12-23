@@ -1,4 +1,3 @@
-
 class People {
     lateinit var name: String
 
