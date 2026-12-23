@@ -22,7 +22,7 @@
 │   └── docs/              # 학습 노트
 ├── android/
 │   ├── basics/        # Android 기초
-│   ├── ui/            # 화면과 탐색
+│   ├── ui/            # 화면과 탐색 ( Jetpack Compose )
 │   └── data/          # 데이터와 앱 구조
 ├── projects/
 │   └── android/       # Android 앱 프로젝트
