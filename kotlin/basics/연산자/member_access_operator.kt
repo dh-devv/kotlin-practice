@@ -17,6 +17,4 @@ fun main() {
     val res: String? =  isNull ?: "default"
 
     println(res)
-
-
 }
