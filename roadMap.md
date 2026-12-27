@@ -20,7 +20,7 @@
 - [✔] 불변 변수와 가변 변수의 차이
 - [✔] 기본 데이터 타입 (Int, Long, Double, Float, Boolean, Char)
 - [✔] 문자열 (String)
-- [ ] 문자열 템플릿
+- [✔] 문자열 템플릿
 - [ ] Nullable 타입 (`?`)
 - [ ] Null 처리 기초 (`?.`, `?:`, `!!`)
 
@@ -63,7 +63,7 @@
 - [ ] 프로퍼티와 메서드
 - [ ] 생성자 기초
 - [ ] `this` 키워드
-- [ ] `data class`
+- [✔] `data class`
 - [ ] `object`
 - [ ] `enum class`
 - [ ] `interface`
