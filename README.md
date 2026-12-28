@@ -1,35 +1,42 @@
 # Android Development
 
-> Kotlin 학습부터 Android 앱 개발까지, 배우고 만든 것을 기록합니다.
+Kotlin 기초와 문제 풀이부터 Android 앱 개발까지의 학습 기록입니다.
 
-`Kotlin` · `Android` · `Gradle`
-
-## 폴더 구조
+## 구성
 
 ```text
 .
 ├── kotlin/
-│   ├── basics/
-│   │   ├── 데이터타입/
-│   │   ├── 지연초기화/
-│   │   ├── hello.kt
-│   │   └── variable.kt
-│   ├── functions/         # 함수
-│   ├── control-flow/      # 조건문과 반복문
-│   ├── collections/       # 리스트와 맵
-│   ├── null-safety/       # null 안정성
-│   ├── oop/               # 클래스와 객체
-│   └── docs/              # 학습 노트
+│   ├── basics/             # 변수, 타입, 연산자, 초기화
+│   ├── collections/        # Array, List, Map
+│   ├── control-flow/       # 조건문과 반복문
+│   ├── functions/          # 함수
+│   ├── null-safety/        # 널 안정성
+│   ├── oop/                # 클래스와 객체
+│   ├── docs/               # 개념별 학습 노트
+│   ├── GPT-probleams/      # 문제 풀이 연습
+│   └── project/            # 콘솔 프로그램 실습
 ├── android/
-│   ├── basics/        # Android 기초
-│   ├── ui/            # 화면과 탐색 ( Jetpack Compose )
-│   └── data/          # 데이터와 앱 구조
-├── projects/
-│   └── android/       # Android 앱 프로젝트
-├── build/             # 로컬 컴파일 결과(.jar, Git 제외)
-└── README.md
+│   ├── basics/
+│   ├── ui/
+│   └── data/
+└── projects/
+    └── android/            # Android 앱 프로젝트
 ```
 
-## 앱 프로젝트
+`android/`와 `projects/android/`는 학습 및 앱 프로젝트를 위한 폴더입니다.
 
-완성한 앱은 `projects/android/` 아래에 프로젝트별로 정리합니다.
+## 학습 노트
+
+- [변수와 초기화](kotlin/docs/01_variable.md)
+- [연산자](kotlin/docs/02_operator.md)
+- [컬렉션](kotlin/docs/collections/)
+- [함수](kotlin/docs/functions/)
+- [객체지향](kotlin/docs/oop/)
+
+## 프로젝트
+
+- `kotlin/project/` — Kotlin 콘솔 프로그램 실습
+- `projects/android/` — Android 앱 프로젝트
+
+컴파일 결과물인 `.jar` 파일은 저장소에서 제외됩니다.
