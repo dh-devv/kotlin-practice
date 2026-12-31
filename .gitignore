@@ -1,1 +1,14 @@
 *.jar
+
+# Local VS Code and Kotlin project settings
+/.vscode/settings.json
+/kotlin/practice/projects/build.gradle.kts
+/kotlin/practice/projects/settings.gradle.kts
+/kotlin/practice/projects/gradle/wrapper/gradle-wrapper.properties
+/kotlin/practice/projects/gradlew
+/kotlin/practice/projects/gradlew.bat
+
+# Kotlin and Gradle build output
+/kotlin/practice/projects/.gradle/
+/kotlin/practice/projects/.kotlin/
+/kotlin/practice/projects/build/
